@@ -8,7 +8,7 @@ guessed_letters = []
 attempts = 6
 
 print("Welcome to Hangman Game")
-print("Your words are related to fruits name :")
+print("Your word is related to fruits name :")
 
 while attempts > 0:
     display_word = ""
@@ -21,7 +21,7 @@ while attempts > 0:
     print("\nWord:", display_word.strip())
 
     if "_" not in display_word:
-        print("Congratulations! You won 🎉")
+        print("Congratulations! You Won !!")
         break
 
     guess = input("Guess a letter: ").lower()
@@ -37,4 +37,5 @@ while attempts > 0:
         print("Wrong guess! Attempts left:", attempts)
 
 if attempts == 0:
+
     print("Game Over! The word was:", word)
